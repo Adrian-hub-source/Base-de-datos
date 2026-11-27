@@ -6,7 +6,7 @@ CREATE TABLE provincia (
 
 CREATE TABLE empresas (
     cod_empre NUMBER(2) PRIMARY KEY,
-    nombre VARCHAR2(25) NOT NULL,
+    nombre VARCHAR2(25) DEFAULT 'Empresa1' NOT NULL,
     fecha_crea DATE
 );
 
