@@ -1,12 +1,14 @@
-create table provincia(
-cod_provincia number(2) PRIMARY KEY,
-nombre varchar2(25)not null,
-pais varchar2(20) check (PAIS IN ('ESPAÑA','PORTUGAL','ITALIA'))
+CREATE TABLE provincia (
+    cod_provincia NUMBER(2) PRIMARY KEY,
+    nombre VARCHAR2(25) NOT NULL,
+    pais VARCHAR2(20) CHECK (pais IN ('ESPAÑA', 'PORTUGAL', 'ITALIA'))
 );
 
-
-create table empresas(
-    cod_empre number(2) PRIMARY KEY,
-    nombre varchar2(25) NOT NULL SET DEFAULT,
-    fecha_crea date (2026/05/28)
+CREATE TABLE empresas (
+    cod_empre NUMBER(2) PRIMARY KEY,
+    nombre VARCHAR2(25) NOT NULL,
+    fecha_crea DATE
 );
+
+INSERT INTO empresas (cod_empre, nombre, fecha_crea)
+VALUES (20, 'Alfa21 S.A.', TO_DATE('2026/05/28', 'yyyy/mm/dd'));
