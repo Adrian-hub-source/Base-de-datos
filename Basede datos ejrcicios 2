@@ -1,3 +1,13 @@
 CREATE TABLE EMPLEADOS3(
-    
+        employee_id number(3) constraint pk_empleados3 primary key,
+        first_name varchar2(20) not null,
+        last_name varchar2(20) not null,
+        email varchar2(50) constraint,
+        phone_number varchar2(20),
+        hire_date date default sysdate,
+        job_id varchar2(10) constraint fk_empleados3_jobs references jobs(job_id),
+        salary number(8,2)
+        commission_pct number(2,2),
+        manager_id number(3) constraint fk_empleados3_manager references empleados3(employee_id), 
+        department_id number(3) constraint fk_empleados3_department references departments(department_id),
 )

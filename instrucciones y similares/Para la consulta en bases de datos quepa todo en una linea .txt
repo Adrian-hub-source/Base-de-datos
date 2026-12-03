@@ -1,18 +1,18 @@
-SET LINESIZE 120
+SET LINESIZE 170
 SET PAGESIZE 200
 
 ALTER SESSION SET NLS_DATE_FORMAT = 'DD/MM/YYYY';
 
-COLUMN employee_id    FORMAT 9999    HEADING 'ID'
-COLUMN first_name     FORMAT A11     HEADING 'NOMBRE'
-COLUMN last_name      FORMAT A11     HEADING 'APELLIDO'
-COLUMN email          FORMAT A8      HEADING 'EMAIL'
-COLUMN phone_number   FORMAT A18     HEADING 'TELEFONO'
-COLUMN hire_date      FORMAT A10     HEADING 'ALTA'
-COLUMN job_id         FORMAT A10     HEADING 'PUESTO'
-COLUMN salary         FORMAT 99G999  HEADING 'SALARIO'
-COLUMN commission_pct FORMAT 0D99    HEADING 'COMIS'
-COLUMN manager_id     FORMAT 9999    HEADING 'JEFE'
-COLUMN department_id  FORMAT 9999    HEADING 'DPTO'
+COLUMN employee_id    FORMAT 9999    HEADING 'employee_id'
+COLUMN first_name     FORMAT A11     HEADING 'first_name'
+COLUMN last_name      FORMAT A11     HEADING 'last_name'
+COLUMN email          FORMAT A8      HEADING 'email'
+COLUMN phone_number   FORMAT A18     HEADING 'phone_number'
+COLUMN hire_date      FORMAT A10     HEADING 'hire_date'
+COLUMN job_id         FORMAT A10     HEADING 'job_id'
+COLUMN salary         FORMAT 99G999  HEADING 'salary'
+COLUMN commission_pct FORMAT 0D99    HEADING 'commission_pct'
+COLUMN manager_id     FORMAT 9999    HEADING 'manager_id'
+COLUMN department_id  FORMAT 9999    HEADING 'department_id'
 
-SELECT * FROM employees;
+SELECT * FROM employees where department_id = 100;
